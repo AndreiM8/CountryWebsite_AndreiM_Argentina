@@ -1,0 +1,220 @@
+   margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+       
+        body {
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #7faeda;
+            color: #7faeda;
+        }
+
+
+
+
+     
+        header {
+            background-color: #7faeda;
+            color: #7faeda;
+            padding: 20px 0;
+        }
+
+
+
+
+
+
+
+
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+
+
+
+        .container{
+            display: flex;
+        }
+
+
+        nav a{
+            flex: 1;
+        }
+
+
+        .about {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #8bb2ec;
+            padding: 60px 20px;
+        }
+
+
+         
+        .about .photos img {
+            width: 100%;
+            border-radius: 8px;
+            width: 350px;
+            height: 325px;
+            box-shadow: rgb(189, 189, 189) 2px 2px 10px;
+        }
+       
+        .photos{
+            display: flex;
+
+
+         }
+
+
+         .photos img{
+            flex: 1;
+            flex-direction: row;}
+
+
+       
+        .welcome {
+             color: #abd0ff;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+
+        .welcome h1 {
+            font-size: 64px;
+            margin-bottom: 20px;
+            margin-top: 1px;
+        }
+
+
+        .welcome p {
+            font-size: 5px;
+        }
+
+
+         .Argentina{
+                text-align: left;
+                margin-left: 60px;
+                margin-top: 60px;
+            }
+     
+        .about {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #bdd7f8;
+            padding: 60px 20px;
+        }
+
+
+        .about .text {
+            flex: 1;
+            margin-right: 20px;
+            font-size: 26px;
+        }
+
+
+        .about .image img {
+            width: 100%;
+            border-radius: 8px;
+            width: 350px;
+            height: 325px;
+            box-shadow: rgb(192, 192, 192) 2px 2px 10px;
+        }
+        #four {
+            font-size: 15px;
+            color: #000000;
+            text-align: center;
+        }
+
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+
+        .about p {
+            font-size: 1.1rem;
+        }
+
+
+       
+        .attractions {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 60px 20px;
+        }
+
+
+        .attractions .item {
+            background-color: #7faeda;
+            border-radius: 8px;
+            overflow: hidden;
+            width: 30%;
+            margin: 20px 0;
+            box-shadow: black 2px 2px 10px;
+        }
+
+
+        .item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+
+        .item h3 {
+            font-size: 28px;
+            padding: 15px;
+            background-color: #000000;
+            color: #fff;
+        }
+
+
+        .item p {
+            padding: 15px;
+            font-size: 16px;
+        }
+
+
+     
+        .contact {
+            background-color: #000000;
+            color:#7faeda;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+
+        .contact h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+
+        .contact p {
+            font-size: 20px;
+        }
+
+
+
+
+            .about .about-text {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+
+
+            .attractions .item {
+                width: 90%;
+            }
